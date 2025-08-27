@@ -1,0 +1,488 @@
+.alojamiento h2 {
+    font-size: 1.875rem;
+}
+
+.images-container {
+    display: grid;
+    grid-template: repeat(2, 200px) / repeat(4, 1fr);
+    grid-template-areas:
+        "img1 img1 img2 img3"
+        "img1 img1 img4 img5";
+    gap: 10px;
+    height: 410px;
+    /* 2 * 200px + gap */
+}
+
+.img-container {
+    overflow: hidden;
+    position: relative;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.img-container-1 {
+    grid-area: img1;
+    border-radius: 5px 0 0 5px;
+}
+
+.img-container-2 {
+    grid-area: img2;
+}
+
+.img-container-3 {
+    grid-area: img3;
+    border-radius: 0 5px 0 0;
+}
+
+.img-container-4 {
+    grid-area: img4;
+}
+
+.img-container-5 {
+    grid-area: img5;
+    border-radius: 0 0 5px 0;
+}
+
+.two-columns {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.alojamiento h3 {
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.first-col {
+    max-width: 850px;
+}
+
+.first-col>*:first-child {
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.first-col>*:nth-child(2) {
+    color: rgb(129, 129, 129);
+    font-weight: 300;
+}
+
+.alojamiento .host-card {
+    background-color: var(--subSecondaryColor);
+    margin-top: 20px;
+    padding: 1em;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 550px;
+}
+
+.alojamiento .host-card p {
+    margin: 0;
+}
+
+.alojamiento .host-card .second-col>*:first-child {
+    font-weight: 600;
+}
+
+.alojamiento .host-card .second-col>*:last-child {
+    font-size: .85rem;
+    font-weight: 300;
+}
+
+.alojamiento .host-card a {
+    margin-left: auto;
+    background-color: var(--mainColor);
+    color: var(--subSecondaryColor);
+    padding: .5em 1em;
+    border-radius: 5px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.reservation-card {
+    width: 380px;
+    padding: 1.5em 1em;
+    border-radius: 5px;
+    background-color: var(--subSecondaryColor);
+}
+
+.reservation-card p {
+    margin: 0;
+}
+
+.reservation-card .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reservation-card .row .price {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.reservation-card .row .price span {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.reservation-card .row .rate {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.reservation-card .row .icon {
+    font-size: 16px;
+}
+
+.reservation-card .row.price {
+    padding-top: 10px;
+    border-top: 1px solid gainsboro;
+    border-radius: 2px;
+}
+
+.reservation-card .row.price>*:first-child {
+    font-weight: 600;
+}
+
+.reservation-card .total-price {
+    font-weight: 300;
+}
+
+.reservation-card form {
+    margin: 20px 0;
+}
+
+.reservation-card form .inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: .5em;
+}
+
+.reservation-card form .input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.reservation-card form input {
+    border: none;
+    background-color: inherit;
+    width: auto;
+    color: #717171;
+    font-family: inherit;
+    font-size: 16px;
+    padding: 0;
+}
+
+.reservation-card form input:focus {
+    outline: none;
+    border-bottom: 1px solid var(--mainColor);
+}
+
+.reservation-card form button {
+    border: none;
+    padding: .5em 0;
+    font-size: 1.1rem;
+    background-color: var(--mainColor);
+    border-radius: 5px;
+    font-weight: 600;
+    color: var(--subSecondaryColor);
+    margin-top: 10px;
+    width: 100%;
+}
+
+.reservation-card form button:disabled {
+    opacity: .7;
+    cursor: default;
+}
+
+.reservation-card .success-message {
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.habitaciones-hotel {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.habitacion-card {
+    padding: .75em;
+    background-color: var(--subSecondaryColor);
+    border-radius: 5px;
+}
+
+.habitacion-card .img-container {
+    width: 220px;
+    height: 160px;
+    background-color: #717171;
+    position: relative;
+    border-radius: 5px;
+}
+
+.habitacion-card .img-container img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.habitacion-card .img-container span {
+    position: absolute;
+    background-color: var(--hotelColor);
+    padding: .5em;
+    border-radius: 5px;
+    font-size: 12px;
+    color: var(--subSecondaryColor);
+    font-weight: 500;
+    text-transform: capitalize;
+    top: 5px;
+    left: 5px;
+}
+
+.habitacion-card .habitacion-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.habitacion-card .habitacion-info p {
+    margin: 0;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #717171;
+    font-weight: 300;
+}
+
+.habitacion-card .price {
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.habitacion-card .price span {
+    font-weight: 300;
+    font-size: 16px;
+    color: #717171;
+}
+
+.habitacion-card button {
+    background-color: var(--mainColor);
+    color: var(--subSecondaryColor);
+    font-family: inherit;
+    font-size: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    padding: .5em 0;
+    margin-top: 10px;
+}
+
+/* Estilos para la sección de reseñas */
+.section-separator {
+    width: 100%;
+    height: 1px;
+    background-color: #e5e5e5;
+    margin: 3em 0;
+}
+
+.reviews-section {
+    margin-top: 2em;
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2em;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.reviews-header h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--mainColor);
+}
+
+.average-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    background-color: var(--subSecondaryColor);
+    padding: 0.75em 1em;
+    border-radius: 8px;
+}
+
+.stars-display {
+    display: flex;
+    gap: 2px;
+}
+
+.review-star {
+    color: #d1d5db;
+    font-size: 1rem;
+}
+
+.review-star.filled {
+    color: #f59e0b;
+}
+
+.rating-number {
+    font-weight: 600;
+    color: var(--mainColor);
+    font-size: 1.1rem;
+}
+
+.reviews-count {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1.5em;
+}
+
+.review-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 1.5em;
+    border: 1px solid #e5e5e5;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.review-card .review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1em;
+}
+
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+}
+
+.reviewer-details h4 {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--mainColor);
+    font-weight: 600;
+}
+
+.review-date {
+    color: #6b7280;
+    font-size: 0.85rem;
+}
+
+.review-rating {
+    display: flex;
+    gap: 2px;
+}
+
+.review-content p {
+    margin: 0;
+    color: #374151;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.loading {
+    text-align: center;
+    padding: 2em;
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+.no-reviews {
+    text-align: center;
+    padding: 3em 1em;
+    background-color: var(--subSecondaryColor);
+    border-radius: 12px;
+    color: #6b7280;
+}
+
+.no-reviews p {
+    margin: 0.5em 0;
+    font-size: 1rem;
+}
+
+.no-reviews p:first-child {
+    font-weight: 600;
+    color: var(--mainColor);
+    font-size: 1.1rem;
+}
+
+/* Responsive para la sección de reseñas */
+@media (max-width: 768px) {
+    .reviews-header {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+    
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .review-card {
+        padding: 1.25em;
+    }
+    
+    .review-card .review-header {
+        flex-direction: column;
+        gap: 1em;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .reviewer-info {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .reviews-section {
+        margin-top: 1.5em;
+    }
+    
+    .reviews-header h3 {
+        font-size: 1.25rem;
+    }
+    
+    .average-rating {
+        flex-direction: column;
+        gap: 0.25em;
+        text-align: center;
+    }
+    
+    .review-card {
+        padding: 1em;
+    }
+}

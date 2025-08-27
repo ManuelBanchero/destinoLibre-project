@@ -1,0 +1,54 @@
+.avatar {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: .3rem solid white;
+}
+
+.avatar>img {
+    width: 100%;
+}
+
+.avatar-letters {
+    background-color: var(--red);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.avatar-icon {
+    background-color: var(--navy);
+}
+
+.avatar>svg {
+    height: 100%;
+    width: 100%;
+    transform: translateY(5px);
+    color: whitesmoke;
+}
+
+.navy {
+    background-color: #1F2937;
+}
+
+.pink {
+    background-color: #DA6AEC;
+}
+
+.red {
+    background-color: #F43F5E;
+}
+
+.blue {
+    background-color: #2F74DC;
+}
+
+.green {
+    background-color: #22CD90;
+}

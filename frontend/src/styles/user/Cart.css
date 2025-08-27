@@ -1,0 +1,266 @@
+.cart-page {
+    padding: 2em 0;
+}
+
+.cart-page h1 {
+    margin-bottom: 1em;
+    color: var(--mainColor);
+}
+
+.cart-section {
+    background-color: var(--subSecondaryColor);
+    padding: 1.5em;
+    border-radius: 10px;
+    margin-bottom: 2em;
+}
+
+.cart-section h2 {
+    margin-bottom: 1em;
+    font-size: 1.25rem;
+}
+
+.cart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.cart-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cart-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.cart-info {
+    padding: 1em;
+}
+
+.cart-info .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 0.5em;
+}
+
+.cart-info h3 {
+    margin: 0;
+    color: var(--mainColor);
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+.rate {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #717171;
+}
+
+.rate .icon {
+    color: gold;
+}
+
+.hotel-name,
+.location {
+    color: #717171;
+    margin: 0.5em 0;
+}
+
+.dates {
+    margin: 1em 0;
+    color: #717171;
+    line-height: 1.5;
+}
+
+.price-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1em 0;
+}
+
+.nights {
+    color: #717171;
+    margin: 0;
+}
+
+.cart-card .price {
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin: 0;
+    margin-top: 15px !important;
+    padding-top: 10px;
+    border-top: .5px solid gainsboro;
+}
+
+.cart-card .price span {
+    font-size: 22px;
+    margin-left: 5px;
+    font-weight: 700;
+}
+
+.status {
+    margin-top: 1em;
+    padding-top: 1em;
+    border-top: 1px solid #e5e5e5;
+}
+
+.status span {
+    font-weight: 500;
+}
+
+.status .confirmada {
+    color: #28a745;
+}
+
+.status .pendiente {
+    color: #ffc107;
+}
+
+.status .cancelada {
+    color: #dc3545;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 3em;
+    background-color: var(--subSecondaryColor);
+    border-radius: 10px;
+}
+
+.browse-btn {
+    display: inline-block;
+    background-color: var(--mainColor);
+    color: white;
+    padding: 0.75em 1.5em;
+    border-radius: 5px;
+    margin-top: 1em;
+    text-decoration: none;
+}
+
+.browse-btn:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .cart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.btn-delete {
+    width: 100%;
+    margin-top: 20px;
+    border: 1px solid #F87171;
+    color: #F87171;
+    background-color: #FEF2F2;
+    font-weight: 700;
+    padding: .5em 1em;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.btn-details {
+    border: 1px solid red;
+    font-size: 13px;
+    border: 1px solid #047857;
+    color: #047857;
+    background-color: #ECFDF5;
+    font-weight: 600;
+    border-radius: 5px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: .5em 1em;
+}
+
+.cart-summary {
+    margin-top: 20px;
+    background-color: var(--subSecondaryColor);
+    padding: 1.5em;
+    border-radius: 10px;
+    max-width: 400px;
+    margin-left: auto;
+}
+
+.summary-details {
+    margin: 1em 0;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.summary-row.total {
+    font-weight: 600;
+    font-size: 1.2rem;
+    border-top: 1px solid #e5e5e5;
+    padding-top: 10px;
+}
+
+.checkout-btn {
+    width: 100%;
+    background-color: var(--mainColor);
+    color: white;
+    border: none;
+    padding: .75em 1em;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.checkout-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.success-message {
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.error-message {
+    color: #F87171;
+    border: 1px solid #F87171;
+    text-align: center;
+    margin-top: 10px !important;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #FEF2F2;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 3em;
+    background-color: var(--subSecondaryColor);
+    border-radius: 10px;
+}
+
+.browse-btn {
+    display: inline-block;
+    background-color: var(--mainColor);
+    color: white;
+    padding: 0.75em 1.5em;
+    border-radius: 5px;
+    margin-top: 1em;
+}
+
+.warning {
+    font-size: 14px;
+    font-style: italic;
+    color: #F87171;
+}

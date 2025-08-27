@@ -1,0 +1,165 @@
+.container.home {
+    flex-direction: column;
+    gap: 20px;
+}
+
+.alojamientos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Filtros activos */
+.active-filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.active-filter-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 20px;
+    background-color: #f3f4f6;
+    color: #374151;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.active-filter-btn:hover {
+    background-color: #e5e7eb;
+    border-color: #9ca3af;
+}
+
+.remove-filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #6b7280;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.active-filter-btn:hover .remove-filter {
+    background-color: #ef4444;
+}
+
+.filterBy {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 10px;
+}
+
+.filter {
+    border: 2px solid;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.filter.host {
+    border-color: #8B5CF6;
+    background-color: #EDE9FE;
+    color: #8B5CF6;
+    cursor: default;
+}
+
+.filter.host.active {
+    background-color: #8B5CF6;
+    color: #EDE9FE;
+    cursor: pointer;
+}
+
+
+.filter.departamentos {
+    border-color: #F43F5E;
+    background-color: #FEE2E2;
+    color: #F43F5E;
+}
+
+.filter.departamentos.active {
+    background-color: #F43F5E;
+    color: #FEE2E2;
+}
+
+.filter.hoteles {
+    border-color: #22CD90;
+    background-color: #D1FAE5;
+    color: #22CD90;
+}
+
+.filter.hoteles.active {
+    background-color: #22CD90;
+    color: #D1FAE5;
+}
+
+.filter.ubicacion {
+    border-color: #2F74DC;
+    background-color: #DBEAFE;
+    color: #2F74DC;
+}
+
+.filter.ubicacion.active {
+    background-color: #2F74DC;
+    color: #DBEAFE;
+}
+
+.clear-filter {
+    padding: 0.5rem 1rem;
+    font-family: inherit;
+    border: none;
+    text-decoration: underline;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 20px;
+    background-color: white;
+    color: #64748b;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.filter-btn:hover {
+    border-color: #cbd5e1;
+    background-color: #f8fafc;
+}
+
+.filter-btn.active {
+    border-color: #3b82f6;
+    background-color: #3b82f6;
+    color: white;
+}
+
+.alojamientos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}

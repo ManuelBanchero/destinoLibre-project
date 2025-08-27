@@ -1,0 +1,254 @@
+/* Estilos para la página de reseña */
+.review-page {
+    padding: 2em 0;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.review-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2em;
+}
+
+.review-page .page-header h1 {
+    margin: 0;
+    color: var(--mainColor);
+    font-size: 2rem;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    background-color: var(--mainColor);
+    color: white;
+    padding: 0.75em 1.5em;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.btn-back:hover {
+    opacity: .9;
+}
+
+.review-container {
+    background-color: white;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.review-header {
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.review-header h2 {
+    color: var(--mainColor);
+    font-size: 1.5rem;
+    margin-bottom: 0.5em;
+}
+
+.review-header p {
+    color: #6B7280;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Estilos para el formulario de reseña */
+.review-form-container {
+    width: 100%;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #374151;
+    font-size: 1rem;
+}
+
+.stars-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.star {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #D1D5DB;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0.25em;
+    border-radius: 4px;
+}
+
+.star:hover {
+    transform: scale(1.1);
+}
+
+.star.active {
+    color: #F59E0B;
+}
+
+.rating-text {
+    color: #6B7280;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-left: 0.5em;
+}
+
+.form-group textarea {
+    padding: 1em;
+    border: 2px solid #E5E7EB;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    resize: none;
+    min-height: 120px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--mainColor);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-group textarea.error {
+    border-color: #EF4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.error-message {
+    color: #EF4444;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.global-error {
+    background-color: #FEE2E2;
+    border: 1px solid #FECACA;
+    border-radius: 6px;
+    padding: 1em;
+    color: #DC2626;
+    font-weight: 500;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1em;
+}
+
+.btn-primary {
+    background-color: var(--mainColor);
+    color: white;
+    border: none;
+    padding: 0.875em 2em;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 140px;
+}
+
+.btn-primary:hover:not(:disabled) {
+    opacity: .9;
+}
+
+.btn-primary:disabled {
+    background-color: #9CA3AF;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .review-page {
+        padding: 1em;
+    }
+
+    .review-page .page-header {
+        flex-direction: column;
+        gap: 1em;
+        text-align: center;
+    }
+
+    .review-page .page-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn-back {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .review-container {
+        padding: 1.5em;
+    }
+
+    .review-header h2 {
+        font-size: 1.25rem;
+    }
+
+    .star {
+        font-size: 1.75rem;
+    }
+
+    .form-actions {
+        justify-content: stretch;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .review-page {
+        padding: 0.5em;
+    }
+
+    .review-container {
+        padding: 1em;
+    }
+
+    .review-page .page-header h1 {
+        font-size: 1.25rem;
+    }
+
+    .btn-back {
+        padding: 0.625em 1.25em;
+        font-size: 0.85rem;
+    }
+
+    .star {
+        font-size: 1.5rem;
+        padding: 0.125em;
+    }
+
+    .form-group textarea {
+        font-size: 0.9rem;
+    }
+}
